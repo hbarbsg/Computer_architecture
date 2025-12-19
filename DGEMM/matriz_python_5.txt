@@ -1,0 +1,1 @@
+Execution time for 1024 x 1024 matrix: 79.155 seconds

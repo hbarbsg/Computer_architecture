@@ -1,0 +1,1 @@
+Execution time for 512 x 512 matrix: 9.486 seconds

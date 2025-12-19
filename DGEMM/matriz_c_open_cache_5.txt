@@ -1,0 +1,6 @@
+Matrix size: 256x256, Execution time: 0.016 seconds
+Matrix size: 512x512, Execution time: 0.140 seconds
+Matrix size: 1024x1024, Execution time: 1.067 seconds
+Matrix size: 2048x2048, Execution time: 8.729 seconds
+Matrix size: 4096x4096, Execution time: 76.882 seconds
+Matrix size: 8192x8192, Execution time: 616.656 seconds
